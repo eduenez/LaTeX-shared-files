@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26 18:56 UTC",
+ "generated": "2026-12-11 16:13 UTC",
  "mode": "push",
  "only": null,
  "skip": null,
@@ -11,26 +11,19 @@
    "model": "master",
    "exists": true,
    "branch": "main",
-   "head": "36d0f01",
+   "head": "b0ddad9",
    "ahead": 0,
    "behind": 0,
-   "dirty": 4,
-   "outcome": "done",
-   "steps": [
-    {
-     "name": "LaTeX-shared-files",
-     "phase": "commit",
-     "status": "done",
-     "detail": "committed 36d0f01, pushed"
-    }
-   ]
+   "dirty": 0,
+   "outcome": "ok",
+   "steps": []
   },
   {
    "name": "math-bibliography",
    "model": "master",
    "exists": true,
    "branch": "main",
-   "head": "6db13fe",
+   "head": "c89be63",
    "ahead": 0,
    "behind": 0,
    "dirty": 0,
@@ -40,7 +33,7 @@
      "name": "math-bibliography",
      "phase": "commit",
      "status": "done",
-     "detail": "committed 6db13fe, pushed"
+     "detail": "committed c89be63, pushed"
     }
    ]
   },
@@ -49,7 +42,7 @@
    "model": "vendored-simple",
    "exists": true,
    "branch": "main",
-   "head": "b9f579e",
+   "head": "decffd7",
    "ahead": 0,
    "behind": 0,
    "dirty": 0,
@@ -77,28 +70,15 @@
    "ahead": 0,
    "behind": 0,
    "dirty": 0,
-   "outcome": "done",
-   "steps": [
-    {
-     "name": "LaTeX-codespace-template",
-     "phase": "propagate",
-     "status": "done",
-     "detail": "toolkit 1 updated/0 new"
-    },
-    {
-     "name": "LaTeX-codespace-template",
-     "phase": "commit",
-     "status": "done",
-     "detail": "committed 31d097a, pushed"
-    }
-   ]
+   "outcome": "nothing",
+   "steps": []
   },
   {
    "name": "QuantumDI",
    "model": "vendored-simple",
    "exists": true,
    "branch": "main",
-   "head": "ca775ec",
+   "head": "cf3c2c8",
    "ahead": 0,
    "behind": 0,
    "dirty": 0,
@@ -108,13 +88,13 @@
      "name": "QuantumDI",
      "phase": "propagate",
      "status": "done",
-     "detail": "toolkit 1 updated/0 new"
+     "detail": "toolkit 3 updated/0 new"
     },
     {
      "name": "QuantumDI",
      "phase": "commit",
      "status": "done",
-     "detail": "committed ca775ec, pushed"
+     "detail": "committed cf3c2c8, pushed"
     }
    ]
   },
@@ -123,25 +103,12 @@
    "model": "vendored-simple",
    "exists": true,
    "branch": "main",
-   "head": "ec01fc5",
+   "head": "d4306d3",
    "ahead": 0,
    "behind": 0,
    "dirty": 0,
-   "outcome": "done",
-   "steps": [
-    {
-     "name": "QuantumTeam",
-     "phase": "propagate",
-     "status": "done",
-     "detail": "toolkit 1 updated/0 new"
-    },
-    {
-     "name": "QuantumTeam",
-     "phase": "commit",
-     "status": "done",
-     "detail": "committed ec01fc5, pushed"
-    }
-   ]
+   "outcome": "nothing",
+   "steps": []
   },
   {
    "name": "ProbabilityModels",
@@ -232,25 +199,12 @@
    "model": "submodule",
    "exists": true,
    "branch": "master",
-   "head": "3668841",
+   "head": "a142086",
    "ahead": 0,
    "behind": 0,
    "dirty": 0,
-   "outcome": "done",
-   "steps": [
-    {
-     "name": "research",
-     "phase": "propagate",
-     "status": "done",
-     "detail": "moved _packages"
-    },
-    {
-     "name": "research",
-     "phase": "commit",
-     "status": "done",
-     "detail": "committed 3668841, pushed"
-    }
-   ]
+   "outcome": "nothing",
+   "steps": []
   }
  ],
  "retired_keys": 448,

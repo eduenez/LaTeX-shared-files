@@ -2,7 +2,7 @@
 
 *Written by `vendor.py sync-all` at the end of every `--apply`/`--push` run (also an interrupted one). Do not edit. Machine-readable: `sync-status.json`.*
 
-**Last run:** 2026-11-26 18:56 UTC, `--push`, completed.
+**Last run:** 2026-12-11 16:13 UTC, `--push`, completed.
 
 **Open issues: 0** — every repository looked at is current, clean and published.
 
@@ -11,13 +11,13 @@
 
 | Repository | Model | Branch | HEAD | vs origin | Last run |
 |---|---|---|---|---|---|
-| `LaTeX-shared-files` | master | main | `36d0f01` | dirty | done |
-| `math-bibliography` | master | main | `6db13fe` | in sync | done |
-| `no-free-lunch` | vendored-simple | main | `b9f579e` | in sync | nothing |
+| `LaTeX-shared-files` | master | main | `b0ddad9` | in sync | ok |
+| `math-bibliography` | master | main | `c89be63` | in sync | done |
+| `no-free-lunch` | vendored-simple | main | `decffd7` | in sync | nothing |
 | `topos-logic` | vendored-simple | main | `a1418c1` | in sync | nothing |
-| `LaTeX-codespace-template` | vendored-simple | main | `31d097a` | in sync | done |
-| `QuantumDI` | vendored-simple | main | `ca775ec` | in sync | done |
-| `QuantumTeam` | vendored-simple | main | `ec01fc5` | in sync | done |
+| `LaTeX-codespace-template` | vendored-simple | main | `31d097a` | in sync | nothing |
+| `QuantumDI` | vendored-simple | main | `cf3c2c8` | in sync | done |
+| `QuantumTeam` | vendored-simple | main | `d4306d3` | in sync | nothing |
 | `ProbabilityModels` | vendored-simple | main | `d27524f` | in sync | nothing |
 | `RealRandom` | vendored-simple | main | `ff0c505` | in sync | nothing |
 | `RealStructures` | vendored-simple | main | `395e013` | in sync | nothing |
@@ -25,7 +25,7 @@
 | `eduenez.github.io` | submodule | main | `b8e0318` | in sync | nothing |
 | `talks` | submodule | main | `e05a2d8` | in sync | nothing |
 | `grants` | vendored-simple | master | `0a8e96b` | in sync | nothing |
-| `research` | submodule | master | `3668841` | in sync | done |
+| `research` | submodule | master | `a142086` | in sync | nothing |
 
 ## Citations of retired keys left as they are
 
